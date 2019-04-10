@@ -3,7 +3,7 @@
 ![](https://github.com/TheBestSoftInTheWorld/getDataFromJson/blob/master/src/main/resources/persistence.JPG)
 
 I wrote an automatic table generation:
-<property name="hibernate.hbm2ddl.auto" value="update"/>
+**name="hibernate.hbm2ddl.auto" value="update"**
 
 2)The json file is in the resources folder
 
